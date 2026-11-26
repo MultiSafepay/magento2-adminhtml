@@ -26,6 +26,11 @@ use Psr\Http\Client\ClientExceptionInterface;
 
 class Validate extends Action
 {
+    /**
+     * Authorization level of a basic admin session
+     */
+    public const ADMIN_RESOURCE = 'MultiSafepay_ConnectAdminhtml::configuration';
+
     private const MODE_PARAM_KEY_NAME = 'mode';
     private const API_KEY_PARAM_KEY_NAME = 'apiKey';
 

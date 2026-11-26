@@ -23,6 +23,11 @@ use MultiSafepay\ConnectCore\Util\ZipUtil;
 class MultiSafepayLog extends Action
 {
     /**
+     * Authorization level of a basic admin session
+     */
+    public const ADMIN_RESOURCE = 'MultiSafepay_ConnectAdminhtml::configuration';
+
+    /**
      * @var ZipUtil
      */
     private $zipUtil;
