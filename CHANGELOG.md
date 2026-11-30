@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.40.2] - 2026-11-30
+### Security
+- PLGMAG2V2-926: Add missing ADMIN_RESOURCE ACL check to MultiSafepay log download and API key validation controllers, thanks to @lbajsarowicz
+
 ## [1.40.1] - 2026-11-10
 ### Changed
 - PLGMAG2V2-919: Add Mage-OS to the CI matrix, thanks to @michielgerritsen
